@@ -11,9 +11,9 @@
     "test": "echo \"No tests yet...\""
   },
   "dependencies": {
-    "@azure/functions": "^4.0.0",
-    "@microsoft/agents-activity": "^1.0.0",
-    "@microsoft/agents-copilotstudio-client": "^1.0.0"
+    "@azure/functions": "^4.16.1",
+    "@microsoft/agents-activity": "^1.6.1",
+    "@microsoft/agents-copilotstudio-client": "^1.6.1"
   },
   "devDependencies": {
     "@types/node": "^20.x",
